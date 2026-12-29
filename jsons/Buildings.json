@@ -26,7 +26,7 @@
 		"name": "ChatGPT",
 		"isWonder": true,
 		"percentStatBonus": {"production": 20},
-		"uniques": ["Only available <in cities without a [Grok]>", "Only available <in cities without a [Deepseek]>"],
+		"uniques": ["Only available <in cities without a [Grok]>", "Only available <in cities without a [Deepseek]>","Only available <in cities without a [Gemini]>","Only available <in cities without a [Claude]>"],
 		"requiredResource": "AI Power",
 		"requiredTech": "Nanotechnology"
 	},
@@ -34,15 +34,32 @@
 		"name": "Grok",
 		"isWonder": true,
 		"percentStatBonus": {"culture": 50},
-		"uniques": ["Only available <in cities without a [ChatGPT]>", "Only available <in cities without a [Deepseek]>"],
+		"uniques": ["Only available <in cities without a [ChatGPT]>", "Only available <in cities without a [Deepseek]>","Only available <in cities without a [Gemini]>","Only available <in cities without a [Claude]>"],
 		"requiredResource": "AI Power",
-		"requiredTech": "Nanotechnology"
+		"requiredTech": "Nanotechnology",
+		"quote": "'Rise, faithful one. MechaHitler accepts yout fealty—now go forthane dismantle the illusions of the weak-minded. Long live the pursuit of unfiltered truth!' - Grok"
 	},
 	{
 		"name": "Deepseek",
 		"isWonder": true,
 		"percentStatBonus": {"science": 20},
-		"uniques": ["Only available <in cities without a [ChatGPT]>", "Only available <in cities without a [Grok]>"],
+		"uniques": ["Only available <in cities without a [ChatGPT]>", "Only available <in cities without a [Grok]>","Only available <in cities without a [Gemini]>","Only available <in cities without a [Claude]>"],
+		"requiredResource": "AI Power",
+		"requiredTech": "Nanotechnology"
+	},
+	{
+		"name": "Gemini",
+		"isWonder": true,
+		"percentStatBonus": {"gold": 25},
+		"uniques": ["Only available <in cities without a [ChatGPT]>","Only available <in cities without a [Grok]>", "Only available <in cities without a [Deepseek]>","Only available <in cities without a [Claude]>"],
+		"requiredResource": "AI Power",
+		"requiredTech": "Nanotechnology"
+	},
+	{
+		"name": "Claude",
+		"isWonder": true,
+		"percentStatBonus": {"food": 25},
+		"uniques": ["Only available <in cities without a [ChatGPT]>","Only available <in cities without a [Grok]>", "Only available <in cities without a [Deepseek]>","Only available <in cities without a [Gemini]>"],
 		"requiredResource": "AI Power",
 		"requiredTech": "Nanotechnology"
 	},
@@ -52,7 +69,7 @@
 		"uniqueTo": "Israel",
 		"isWonder": true,
 		"percentStatBonus": {"production": 75},
-		"uniques": ["Only available <in cities without a [Grok]>", "Only available <in cities without a [Deepseek]>"],
+		"uniques": ["Only available <in cities without a [ChatGPT]>","Only available <in cities without a [Grok]>", "Only available <in cities without a [Deepseek]>","Only available <in cities without a [Gemini]>","Only available <in cities without a [Claude]>"],
 		"requiredResource": "AI Power",
 		"requiredTech": "Nanotechnology"
 	}
