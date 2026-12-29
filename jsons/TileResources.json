@@ -2,5 +2,16 @@
   {
     "name": "AI Power",
     "resourceType": "Strategic",
+  },
+  {
+    "name": "Obamium",
+		"resourceType": "Luxury",
+		"terrainsCanBeFoundOn": ["Desert","Jungle"],
+		"gold": 2,
+		"improvement": "Quarry",
+		"improvementStats": {"happiness": 1},
+		"uniques": ["[+15]% Production when constructing [All] wonders [in this city]",
+					"Special placement during map generation",
+					"Doesn't generate naturally <in [{Desert} {Fresh Water}] tiles>"]
   }
 ]
