@@ -1250,6 +1250,21 @@
 		// Upgrades to Bazooka in BNW
 	},
 	{
+		"name": "Phasers",
+		"unitType": "Ranged",
+		"uniqueTo": "Aliens",
+		"replaces": "Machine Gun",
+		"movement": 2,
+		"strength": 90,
+		"rangedStrength": 36,
+		"range": 2,
+		"cost": 500,
+		"requiredTech": "Ballistics",
+		"requiredResource": "Uranium",
+		"promotions": ["Logistics","Accuracy I"],
+		"attackSound": "phasers"
+	},
+	{
 		"name": "Anti-Aircraft Gun",
 		"unitType": "Gunpowder",
 		"movement": 2,
@@ -1438,9 +1453,8 @@
 		"upgradesTo": "Swordsman",
 		"uniques": ["Nuclear weapon of Strength [1]", "Only available <if [Manhattan Project] is constructed>", "Self-destructs when attacking",
 			"Blast radius [2]"],
-		"attackSound": "nonmetalhit",
-        "civilopediaText": [
-			{"text": "This is not your basic, club-swinging fighter."}
+		"attackSound": "nuke",
+        "civilopediaText": [{"text": "This is not your basic, club-swinging fighter."}]
 	},
 	{
 		"name": "Rocket Artillery",
