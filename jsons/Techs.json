@@ -63,7 +63,7 @@
 				"row": 1,
 				"prerequisites": ["Pottery"],
                 "uniques": ["[+100]% weight to this choice for AI decisions"],
-				"quote": "'He who commands the sea has command of everything. Perchance.' - Themsticles"
+				"quote": "'He who commands the sea has command of the sea. Perchance.' - Themsticles"
 			},
 			{
 				"name": "Calendar",
@@ -104,7 +104,7 @@
 				"row": 10,
 				"prerequisites": ["Mining"],
                 "uniques": ["[+50]% weight to this choice for AI decisions"],
-				"quote": "'Here Hector entered, with a spear eleven cubits long in his hand; the bronze point gleamed in front of him, and was fastened to the shaft of the spear by a ring of gold.' - Homer"
+				"quote": "'D'oh!' - Homer"
 			}
 		]
 	},
@@ -162,14 +162,14 @@
 				"name": "Drama and Poetry",
 				"row": 3,
 				"prerequisites": ["Writing"],
-				"quote": "'What is drama but life with the dull bits cut out.' - Alfred Hitchcock"
+				"quote": "'What is drama but life with the dull bits cut out.' - Alfred Ineedtoitchmycock"
 			},
 			{
 				"name": "Currency",
 				"row": 7,
 				"prerequisites": ["Mathematics"],
                 "uniques": ["[+100]% weight to this choice for AI decisions"],
-				"quote": "'Better is bread with a happy heart than wealth with vexation.' - Amenemope"
+				"quote": "'Better is bread with a happy heart than key with vexation.' - Amenemope"
 			},
 			{
 				"name": "Engineering",
@@ -183,7 +183,7 @@
 				"row": 10,
 				"prerequisites": ["Bronze Working"],
                 "uniques": ["[-50]% weight to this choice for AI decisions"],
-				"quote": "'Do not wait to strike til the iron is hot, but make it hot by striking.' - William Butler Yeats"
+				"quote": "'Do not wait to strike til the iron is hot, but make it hot by striking.' - William yeets butlers"
 			}
 		]
 	},
@@ -267,7 +267,7 @@
 				"name": "Physics",
 				"row": 9,
 				"prerequisites": ["Metal Casting"],
-				"quote": "'Measure what is measurable, and make measurable what is not so.' - Galileo Galilei"
+				"quote": "'Measure what is measurable, and make measurable what is measurable.' - Galileo Galilei"
 			},
 			{
 				"name": "Steel",
@@ -290,7 +290,7 @@
 				"row": 2,
 				"uniques": ["[+1] Movement <for [Embarked] units>","Enables [Embarked] units to enter ocean tiles","[+50]% weight to this choice for AI decisions"],
 				"prerequisites": ["Compass","Education"],
-				"quote": "'Joyfully to the breeze royal Odysseus spread his sail, and with his rudder skillfully he steered.' - Homer"
+				"quote": "'mmm... donut...' - Homer"
 			},
 			{
 				"name": "Acoustics",
